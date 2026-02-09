@@ -1,0 +1,48 @@
+1.
+>Use Case Testing is a software testing technique in which test cases are designed based on use cases.
+>A use case describes the interaction between a user (actor) and the system to achieve a specific goal.
+>The main purpose of use case testing is to verify that the system works correctly for real user scenarios from start to end.
+Example : Use Case: Add Product to Cart 
+         Actor: User
+        Use Case Description: User searches and adds it to the shopping cart.
+
+2.Draw a State Transition Diagram and State Transition Table for Product search and Add to cart?
+
+Transition Diagram
+
+[Start]
+   |
+   v
+[Home Page]
+   |
+   | Enter search input
+   v
+[Search Entered]
+   |
+   | Click Search
+   v
+[Product List Displayed]
+   |
+   | Click on product
+   v
+[Product Details Page]
+   |
+   | Click Add to Cart
+   v
+[Product Added to Cart]
+   |
+   | Click Cart
+   v
+[Cart Page]
+
+State Transition Table
+
+| Entry State            | User Action           | Next State             | System Response                        |
+| ---------------------- | --------------------- | ---------------------- | -------------------------------------- |
+| Home Page              | Enter search input    | Search Entered         | Search text accepted                   |
+| Search Entered         | Click Search          | Product List Displayed | Products shown based on search         |
+| Home Page              | Click Search (empty)  | Error State            | “Search field is empty” error message  |
+| Product List Displayed | Click product         | Product Details Page   | Product details shown                  |
+| Product Details Page   | Click Add to Cart     | Product Added to Cart  | Product added successfully             |
+| Product Added to Cart  | Click Cart            | Cart Page              | Cart displays added products           |
+| Home Page              | Click Cart (no items) | Cart Page              | “Shopping cart is empty” error message |
